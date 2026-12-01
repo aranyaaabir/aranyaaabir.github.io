@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0a848"/>
+      <stop offset=".55" stop-color="#ef6f6c"/>
+      <stop offset="1" stop-color="#8b7fd4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="#1d1132"/>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="url(#ring)" stroke-width="3.5"/>
+  <text x="64" y="76" text-anchor="middle" font-family="Georgia, 'Noto Serif Bengali', serif" font-size="52" font-weight="bold" fill="#f0a848">অ</text>
+  <path d="M84 88 q14 4 20 16 q-14 -2 -22 -10 q-3 -3 -2 -6 z" fill="#3fbfae"/>
+  <circle cx="88" cy="90" r="2.4" fill="#1d1132"/>
+</svg>
